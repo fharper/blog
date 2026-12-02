@@ -69,6 +69,15 @@
   type: livestream
   video: https://www.youtube.com/watch?v=_3BIwY7wYAo
 
+- title: 'Hook your LLM to the real world: building an MCP server from scratch'
+  name: Nerdearla Mexico
+  url: https://nerdearla.com/mexico/
+  city: Mexico City, Mexico
+  date: "2026-11-19"
+  type: talk
+  slides: https://fred.dev/slides/2026-11-19_-_Nerdearla_Mexico_-_Hook_your_LLM_to_the_real_world__building_an_MCP_server_from_scratch.pdf
+  video: https://www.youtube.com/watch?v=d9-H4oO-xFU
+
 - title: devrelshow episode 62 - Ritvi Mishra from CodeRabbit
   name: The devrelshow with Fred
   url: https://fred.dev/devrelshow/
@@ -88,15 +97,6 @@
   date: "2026-11-05"
   type: livestream
   video: https://www.youtube.com/watch?v=a31Rw-SbtOE
-
-- title: 'Hook your LLM to the real world: building an MCP server from scratch'
-  name: Nerdearla Mexico
-  url: https://nerdearla.com/mexico/
-  city: Mexico City, Mexico
-  date: "2026-11-01"
-  type: talk
-  slides: https://fred.dev/slides/2026-11-19_-_Nerdearla_Mexico_-_Hook_your_LLM_to_the_real_world__building_an_MCP_server_from_scratch.pdf
-  video: https://www.youtube.com/watch?v=d9-H4oO-xFU
 
 - title: devrelshow episode 60 - Nancy Chauhan from Arize Al
   name: The devrelshow with Fred
