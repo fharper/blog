@@ -38,12 +38,6 @@
   url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
   type: interview
 
-- title: Nerdearla Argentina, Interview with Audra Montenegro
-  name: Backstage with Fred
-  url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
-  type: interview
-  video: https://www.youtube.com/watch?v=WABYnd0qWLs
-
 - title: devrelshow episode 66 - April Yoho from GitHub
   name: The devrelshow with Fred
   url: https://fred.dev/devrelshow/
@@ -69,6 +63,13 @@
   date: "2026-11-26"
   type: livestream
   video: https://www.youtube.com/watch?v=_3BIwY7wYAo
+
+- title: Nerdearla Argentina, Interview with Audra Montenegro
+  name: Backstage with Fred
+  url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
+  type: interview
+  date: "2026-11-25"
+  video: https://www.youtube.com/watch?v=WABYnd0qWLs
 
 - title: 'Hook your LLM to the real world: building an MCP server from scratch'
   name: Nerdearla Mexico
