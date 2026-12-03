@@ -38,6 +38,11 @@
   url: https://miabajic.dev/podcast/
   type: podcast
 
+- title: TBD
+  name: Community Corner
+  url: https://phparch.com/podcast/community-corner
+  type: podcast
+
 - title: devrelshow episode 66 - April Yoho from GitHub
   name: The devrelshow with Fred
   url: https://fred.dev/devrelshow/
