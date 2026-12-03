@@ -33,11 +33,6 @@
   url: https://www.youtube.com/playlist?list=PL6kQg8bP1Ji5BbNF2iBUn_36uH3WCkRt8
   type: podcast
 
-- title: All Things Open, Interview with Ritvi Mishra
-  name: Backstage with Fred
-  url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
-  type: interview
-
 - title: devrelshow episode 66 - April Yoho from GitHub
   name: The devrelshow with Fred
   url: https://fred.dev/devrelshow/
@@ -49,6 +44,13 @@
   url: https://fred.dev/devrelshow/
   date: "2026-12-10"
   type: livestream
+
+- title: All Things Open, Interview with Ritvi Mishra
+  name: Backstage with Fred
+  url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
+  date: "2026-12-03"
+  type: interview
+  video: "https://www.youtube.com/watch?v=ddot-PnWr20"
 
 - title: devrelshow episode 64 - Jen Person from Mistral Al
   name: The devrelshow with Fred
