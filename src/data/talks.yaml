@@ -23,6 +23,13 @@
   url: https://www.tiny.cloud/
   type: webinar
 
+- title: TBD
+  name: Nerdearla Chile
+  url: https://nerdearla.com/en/chile/
+  city: Santiago, Chile
+  date: "2027-04-14"
+  type: talk
+
 - title: The honest path to open source sustainability
   name: The GitHub Podcast
   url: https://www.youtube.com/playlist?list=PL0lo9MOBetEHmIDpT8KA-qt7Ebb2GhesV
