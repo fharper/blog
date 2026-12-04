@@ -24,6 +24,13 @@
   type: webinar
 
 - title: TBD
+  name: Nerdearla Argentina
+  url: https://nerdearla.com/en/argentina/
+  city: Buenos Aires, Argentina
+  date: "2027-10-01"
+  type: talk
+
+- title: TBD
   name: Nerdearla Chile
   url: https://nerdearla.com/en/chile/
   city: Santiago, Chile
