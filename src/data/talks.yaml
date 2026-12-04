@@ -24,6 +24,13 @@
   type: webinar
 
 - title: TBD
+  name: JSConf México
+  url: https://www.jsconf.mx/en
+  city: Guadalajara, Mexico
+  date: "2027-11-18"
+  type: talk
+
+- title: TBD
   name: Nerdearla Spain
   url: https://nerdearla.com/en/sp/
   city: Madrid, Spain
