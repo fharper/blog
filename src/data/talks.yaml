@@ -24,6 +24,13 @@
   type: webinar
 
 - title: TBD
+  name: Nerdearla Spain
+  url: https://nerdearla.com/en/sp/
+  city: Madrid, Spain
+  date: "2027-11-03"
+  type: talk
+
+- title: TBD
   name: Nerdearla Argentina
   url: https://nerdearla.com/en/argentina/
   city: Buenos Aires, Argentina
