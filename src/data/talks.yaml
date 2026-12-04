@@ -60,7 +60,7 @@
   url: https://www.youtube.com/playlist?list=PLE6i0Bfo_Rjng35IV5YATm-YHJCdda6i9
   date: "2026-12-03"
   type: interview
-  video: "https://www.youtube.com/watch?v=ddot-PnWr20"
+  video: https://www.youtube.com/watch?v=ddot-PnWr20
 
 - title: devrelshow episode 64 - Jen Person from Mistral Al
   name: The devrelshow with Fred
@@ -1576,14 +1576,14 @@
 
 - title: Managed Databases for Redis by DigitalOcean
   name: DigitalOcean
-  url: https://www.digitalocean.com/
+  url: https://www.digitalocean.com
   date: "2019-08-20"
   type: tutorial
   video: https://www.youtube.com/watch?v=q349uzUzX4I
 
 - title: Scaling in the cloud with DigitalOcean
   name: WeWork Labs NYC Hatch 101
-  url: ""
+  url: https://www.digitalocean.com
   date: "2019-08-20"
   city: New York, United States
   slides: https://fred.dev/slides/2019-08-20-WeWork-Labs-Lunch-Learn-Scaling-in-the-cloud-with-DigitalOcean.pdf
