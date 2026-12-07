@@ -204,6 +204,10 @@ module.exports = function (eleventyConfig) {
   });
 
   // Add custom filter to group talks
+  eleventyConfig.addFilter("countClips", function(talks) {
+    return talks.reduce((count, talk) => count + (talk.shorts ? talk.shorts.length : 0), 0);
+  });
+
   eleventyConfig.addFilter("groupShortsByYear", function(talks) {
     const shorts = [];
 
