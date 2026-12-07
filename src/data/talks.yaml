@@ -2235,6 +2235,20 @@
   type: talk
   slides: https://www.slideshare.net/fredericharper/firefox-os-le-web-de-demain-epita-20140606
 
+- title: Remote debugging on Firefox OS
+  name: Frédéric Harper
+  url: https://www.youtube.com/@fharper
+  date: "2014-05-30"
+  type: short
+  video: https://www.youtube.com/shorts/eV-_hbmIlHQ
+
+- title: How to get Firefox OS build version
+  name: Frédéric Harper
+  url: https://www.youtube.com/@fharper
+  date: "2014-05-30"
+  type: short
+  video: https://www.youtube.com/shorts/Iy_PHAWJsy8
+
 - title: 'Firefox OS: HTML5 pour le mobile'
   name: Code(Love)
   url: http://globalshapersmtl.com/codelovehackathon/
