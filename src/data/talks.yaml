@@ -438,6 +438,31 @@
   date: "2026-02-25"
   type: webinar
   video: https://www.youtube.com/watch?v=eX0wTls7tJI
+  shorts:
+    - title: The TinyMCE Dev Community Is Here 🚀
+      url: https://www.youtube.com/shorts/MaRfNklwM7w
+      date: "2026-04-09"
+    - title: Build TinyMCE Faster with React ⚛️
+      url: https://www.youtube.com/shorts/ZxTuO0KXWJw
+      date: "2026-04-16"
+    - title: How to Self-Host TinyMCE 🖥️
+      url: https://www.youtube.com/shorts/euq9i40556Q
+      date: "2026-04-23"
+    - title: Code and Full Page HTML Plugins in TinyMCE 🧩
+      url: https://www.youtube.com/shorts/OwYkjKDqpog
+      date: "2026-04-30"
+    - title: Find Answers Faster with TinyMCE Docs AI 🤖
+      url: https://www.youtube.com/shorts/3wlk_kHSbRw
+      date: "2026-05-07"
+    - title: Full Page HTML Control in TinyMCE 🖊️
+      url: https://www.youtube.com/shorts/2V0S62ODY_g
+      date: "2026-05-14"
+    - title: Inline CSS Made Easy in TinyMCE 🎨
+      url: https://www.youtube.com/shorts/iekhXBDjEuk
+      date: "2026-05-21"
+    - title: "What's in the TinyMCE Developer Center? 🔍"
+      url: https://www.youtube.com/shorts/DVFpNO-Ms1E
+      date: "2026-05-28"
 
 - title: Dev Life Episode 18 | Think Like A Monk, Code Like an Engineer with Frederic Harper
   name: The Dev Life
@@ -547,6 +572,19 @@
   date: "2025-11-20"
   type: webinar
   video: https://www.youtube.com/watch?v=SiTB49YhO3k
+  shorts:
+    - title: Preview a Basic Email Client in React with Resend and TinyMCE
+      url: https://www.youtube.com/shorts/95xTcR_hrTg
+      date: "2026-01-22"
+    - title: Integrate Full Page HTML Control in Your React Email Messaging App
+      url: https://www.youtube.com/shorts/aoVcScPgeRY
+      date: "2026-01-29"
+    - title: 'Developing an Email Messaging App: Add Templates in 2 Minutes'
+      url: https://www.youtube.com/shorts/QX-1tY7k03I
+      date: "2026-02-05"
+    - title: 'Add Inline CSS to Your WYSIWYG Editor: How to Maintain Styles in TinyMCE'
+      url: https://www.youtube.com/shorts/obhSLXA74jE
+      date: "2026-02-12"
 
 - title: devrelshow episode 41 - Ondřej Chrastina from CKEditor
   name: The devrelshow with Fred
@@ -639,6 +677,28 @@
   date: "2025-09-24"
   type: webinar
   video: https://www.youtube.com/watch?v=krFPw0Buneg
+  shorts:
+    - title: 'Add @Mentions to Your Editor: How to Fetch Users in TinyMCE'
+      url: https://www.youtube.com/shorts/iEOjVOsV0wE
+      date: "2025-11-20"
+    - title: 'Roll It Back: Add Revision History to TinyMCE in Minutes'
+      url: https://www.youtube.com/shorts/D7dPGZlVAno
+      date: "2025-11-27"
+    - title: 'Track Text Suggestions Without the Mess: Suggested Edits in TinyMCE'
+      url: https://www.youtube.com/shorts/te6DCsS44_w
+      date: "2025-12-04"
+    - title: 'TinyMCE Comments in Action: What Your Users Will See'
+      url: https://www.youtube.com/shorts/adbWQXe_xVo
+      date: "2025-12-11"
+    - title: 'Mentions That Work: See the UX Inside TinyMCE'
+      url: https://www.youtube.com/shorts/ZvdS0CZQVMM
+      date: "2025-12-18"
+    - title: 'Every Edit Saved: What TinyMCE’s Revision History UX Looks Like'
+      url: https://www.youtube.com/shorts/GluwwvhECZc
+      date: "2026-01-08"
+    - title: What Native Collaboration Features Are Available in TinyMCE?
+      url: https://www.youtube.com/shorts/Z1WixwsYwZE
+      date: "2026-01-15"
 
 - title: 'Accessible by Design: How On-the-Spot Accessibility Checking Transforms Course Creation in Moodle'
   name: MoodleMoot Global
