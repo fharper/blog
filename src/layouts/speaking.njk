@@ -26,6 +26,7 @@ layout: base.njk
     <button class="tab-button" data-tab="webinars">Webinars</button>
     <button class="tab-button" data-tab="interviews">Interviews</button>
     <button class="tab-button" data-tab="tutorials">Tutorials</button>
+    <button class="tab-button" data-tab="shorts">Shorts</button>
   </div>
 
   <!-- Talks Tab Content -->
@@ -174,6 +175,18 @@ layout: base.njk
       <p>{{ groupedTalks.pastTutorials[year].length }} tutorial{% if groupedTalks.pastTutorials[year].length != 1 %}s{% endif %}</p>
       <div class="talks">
         {% for event in groupedTalks.pastTutorials[year] %}
+          {% include "talk-item.njk" %}
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+  <!-- Shorts Tab Content -->
+  <div id="shorts-tab" class="tab-content">
+    {% for group in talks | groupShortsByYear %}
+      <h2 id="past-short-{{ group.year }}">{{ group.year }}</h2>
+      <p>{{ group.shorts.length }} short{% if group.shorts.length != 1 %}s{% endif %}</p>
+      <div class="talks">
+        {% for event in group.shorts %}
           {% include "talk-item.njk" %}
         {% endfor %}
       </div>

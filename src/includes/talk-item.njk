@@ -14,6 +14,10 @@
     <a href="{{ event.video }}">VIDEO</a>
   {% endif %}
 
+  {% if event.fullVideo %}
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="{{ event.fullVideo }}">FULL VIDEO</a>
+  {% endif %}
+
   {% if event.audio %}
     {% if event.slides or event.video %}&nbsp;&nbsp;&nbsp;&nbsp;{% endif %}
     <a href="{{ event.audio }}">AUDIO</a>

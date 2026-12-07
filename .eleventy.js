@@ -204,6 +204,41 @@ module.exports = function (eleventyConfig) {
   });
 
   // Add custom filter to group talks
+  eleventyConfig.addFilter("groupShortsByYear", function(talks) {
+    const shorts = [];
+
+    for (const talk of talks) {
+      // A short recorded as a short: its own entry, with type: short
+      if (talk.type && talk.type.toLowerCase() === 'short') {
+        shorts.push(talk);
+      }
+
+      // Clips cut from a longer video: the shorts list under that video's entry
+      for (const short of talk.shorts || []) {
+        shorts.push({
+          name: talk.name,
+          url: talk.url,
+          title: short.title,
+          video: short.url,
+          date: short.date || talk.date,
+          type: 'short',
+          fullVideo: talk.video,
+          comment: `From ${talk.title}`
+        });
+      }
+    }
+
+    shorts.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+    const byYear = {};
+    for (const short of shorts) {
+      const year = String(short.date).slice(0, 4);
+      (byYear[year] = byYear[year] || []).push(short);
+    }
+
+    return Object.keys(byYear).sort((a, b) => b - a).map((year) => ({ year, shorts: byYear[year] }));
+  });
+
   eleventyConfig.addFilter("groupTalksByYear", function(talks) {
     if (!talks || !Array.isArray(talks)) {
       return {
