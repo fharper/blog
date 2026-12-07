@@ -263,7 +263,8 @@ module.exports = function (eleventyConfig) {
         podcastStats: { total: 0, past: 0, upcoming: 0 },
         webinarStats: { total: 0, past: 0, upcoming: 0 },
         interviewStats: { total: 0, past: 0, upcoming: 0 },
-        tutorialStats: { total: 0, past: 0, upcoming: 0, shorts: 0 }
+        tutorialStats: { total: 0, past: 0, upcoming: 0 },
+        shortStats: { past: 0 }
       };
     }
 
@@ -317,8 +318,10 @@ module.exports = function (eleventyConfig) {
       tutorialStats: {
         total: 0,
         past: 0,
-        upcoming: 0,
-        shorts: 0
+        upcoming: 0
+      },
+      shortStats: {
+        past: 0
       }
     };
 
@@ -333,7 +336,7 @@ module.exports = function (eleventyConfig) {
       const isWebinar = talk.type && talk.type.toLowerCase() === 'webinar';
       const isInterview = talk.type && talk.type.toLowerCase() === 'interview';
       const isShort = talk.type && talk.type.toLowerCase() === 'short';
-      const isTutorial = isShort || (talk.type && talk.type.toLowerCase() === 'tutorial');
+      const isTutorial = talk.type && talk.type.toLowerCase() === 'tutorial';
 
       if (isLivestream) {
         result.livestreamStats.total++;
@@ -391,6 +394,10 @@ module.exports = function (eleventyConfig) {
           result.pastInterviews[year].push(talk);
           result.interviewStats.past++;
         }
+      } else if (isShort) {
+        if (!isUpcoming) {
+          result.shortStats.past++;
+        }
       } else if (isTutorial) {
         result.tutorialStats.total++;
 
@@ -404,10 +411,6 @@ module.exports = function (eleventyConfig) {
           }
           result.pastTutorials[year].push(talk);
           result.tutorialStats.past++;
-
-          if (isShort) {
-            result.tutorialStats.shorts++;
-          }
         }
       } else {
         result.stats.total++;
