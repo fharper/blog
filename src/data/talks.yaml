@@ -507,6 +507,19 @@
   type: podcast
   audio: https://creators.spotify.com/pod/profile/dev-leader/episodes/Is-Developer-Relations-Right-for-You--An-Honest-Breakdown-With-Fred-Harper-e3dl91m
   video: https://www.youtube.com/watch?v=wps_g0NIQ9c
+  shorts:
+    - title: "You can't build real developer trust by constantly pitching your product."
+      url: https://www.youtube.com/shorts/j2bmVYsGJLA
+      date: "2026-07-27"
+    - title: "Developers hate being sold to, so good developer marketing doesn't sell."
+      url: https://www.youtube.com/shorts/IwPrjyt89Go
+      date: "2026-07-28"
+    - title: "You don't have to be an extrovert to be a great developer advocate."
+      url: https://www.youtube.com/shorts/-YovNKb3QT4
+      date: "2026-07-29"
+    - title: 'The DevRel job really comes down to one thing: do you actually like people?'
+      url: https://www.youtube.com/shorts/RETwDvULjrE
+      date: "2026-07-30"
 
 - title: devrelshow episode 43 - Brenna Buuck from MinIO
   name: The devrelshow with Fred
