@@ -97,6 +97,10 @@
   date: "2026-12-03"
   type: livestream
   video: https://www.youtube.com/watch?v=dcseIb-z3EE
+  shorts:
+    - title: Is AI code really that bad?
+      url: https://www.youtube.com/shorts/lIr7BKn-B5s
+      date: "2026-12-04"
 
 - title: devrelshow episode 63 - Fahad Shah from RisingWave
   name: The devrelshow with Fred
@@ -104,6 +108,10 @@
   date: "2026-11-26"
   type: livestream
   video: https://www.youtube.com/watch?v=_3BIwY7wYAo
+  shorts:
+    - title: Process only new data with RisingWave
+      url: https://www.youtube.com/shorts/j4Xqv4nvmt0
+      date: "2026-11-27"
 
 - title: Nerdearla Argentina, Interview with Audra Montenegro
   name: Backstage with Fred
@@ -126,6 +134,10 @@
   url: https://fred.dev/devrelshow/
   date: "2026-11-12"
   type: livestream
+  shorts:
+    - title: Rebuilding trust with AI agents
+      url: https://www.youtube.com/shorts/IEVqLBdwOoc
+      date: "2026-11-13"
 
 - title: Tiny Bits with Fred - Add TinyMCE in Two Steps
   name: TinyMCE
@@ -140,6 +152,10 @@
   date: "2026-11-05"
   type: livestream
   video: https://www.youtube.com/watch?v=a31Rw-SbtOE
+  shorts:
+    - title: An MCP with no OAuth code
+      url: https://www.youtube.com/shorts/FGY9gAJFvk4
+      date: "2026-11-06"
 
 - title: devrelshow episode 60 - Nancy Chauhan from Arize Al
   name: The devrelshow with Fred
@@ -147,6 +163,10 @@
   date: "2026-10-29"
   type: livestream
   video: https://www.youtube.com/watch?v=39i6o3_Ut-w
+  shorts:
+    - title: Who are your docs really for now? 📚
+      url: https://www.youtube.com/shorts/HP75fgTmwpo
+      date: "2026-10-30"
 
 - title: devrelshow episode 59 - Adnan Rahić from Bindplane
   name: The devrelshow with Fred
@@ -154,6 +174,10 @@
   date: "2026-10-22"
   type: livestream
   video: https://www.youtube.com/watch?v=Xef5V6DHa4E
+  shorts:
+    - title: The best use case of AI? 🤖
+      url: https://www.youtube.com/shorts/bfsF9L1jdAk
+      date: "2026-10-26"
 
 - title: Bring your Kubernetes game to the next level with these open-source tools
   name: All Things Open
@@ -169,6 +193,10 @@
   date: "2026-10-15"
   type: livestream
   video: https://www.youtube.com/watch?v=xPy1dZtdDnE
+  shorts:
+    - title: 'AI gets you 80% there 🤖'
+      url: https://www.youtube.com/shorts/yga_WzZhOJg
+      date: "2026-10-17"
 
 - title: devrelshow episode 57 - Tyler Hannan from ClickHouse
   name: The devrelshow with Fred
@@ -176,6 +204,16 @@
   date: "2026-10-08"
   type: livestream
   video: https://www.youtube.com/watch?v=i6Z7V_G-BO4
+  shorts:
+    - title: Has AI made developers obsolete?
+      url: https://www.youtube.com/shorts/82QGC0VdnRM
+      date: "2026-10-09"
+    - title: "I don't believe in work-life balance anymore"
+      url: https://www.youtube.com/shorts/69z-fizKP60
+      date: "2026-10-12"
+    - title: 7.9B rows in 1.3s with ClickHouse ⚡
+      url: https://www.youtube.com/shorts/7rzqhILQyHc
+      date: "2026-10-13"
 
 - title: 'AI, Your Way: Umbraco AI, Community Packages and Lessons From the Trenches'
   name: Umbraco US Festival
@@ -219,6 +257,10 @@
   date: "2026-09-03"
   type: livestream
   video: https://www.youtube.com/watch?v=mk6zJTLqLtA
+  shorts:
+    - title: AI makes him feel superhuman 🦸
+      url: https://www.youtube.com/shorts/vcuYlX5Rh_Q
+      date: "2026-10-29"
 
 - title: devrelshow episode 55 - Gabriel L. Manor from Permit.io
   name: The devrelshow with Fred
@@ -226,6 +268,13 @@
   date: "2026-08-06"
   type: livestream
   video: https://www.youtube.com/watch?v=UBpljrtvPgc
+  shorts:
+    - title: DevRel pushed him past his comfort zone
+      url: https://www.youtube.com/shorts/4iDwxxuMylE
+      date: "2026-08-11"
+    - title: "AI made content cheap. Your voice isn't!"
+      url: https://www.youtube.com/shorts/IGq8SGsEHtM
+      date: "2026-11-05"
 
 - title: devrelshow episode 54 - Heather Downing from Yugabyte
   name: The devrelshow with Fred
@@ -233,6 +282,10 @@
   date: "2026-07-30"
   type: livestream
   video: https://www.youtube.com/watch?v=4fa7HooaE0A
+  shorts:
+    - title: "Devs don't want your wacky words"
+      url: https://www.youtube.com/shorts/ZTeTWbnJ-1k
+      date: "2026-11-01"
 
 - title: Umbraco Codegarden, Interview with Filip Bech-Larsen
   name: Backstage with Fred
@@ -247,6 +300,13 @@
   date: "2026-07-16"
   type: livestream
   video: https://www.youtube.com/watch?v=cASKKadsefo
+  shorts:
+    - title: 'DevRel: a mission, not just a team'
+      url: https://www.youtube.com/shorts/OzxtrzrSW-k
+      date: "2026-07-21"
+    - title: 'Developer first, advocate second? 💻'
+      url: https://www.youtube.com/shorts/q4Ho8-etATI
+      date: "2026-11-03"
 
 - title: DevDays Europe, Interview with Horacio Gonzalez
   name: Backstage with Fred
@@ -261,6 +321,10 @@
   date: "2026-07-09"
   type: livestream
   video: https://www.youtube.com/watch?v=uQ4KmED0Mlg
+  shorts:
+    - title: Content quotas are dangerous for DevRel
+      url: https://www.youtube.com/shorts/tcgozsHmdkc
+      date: "2026-11-08"
 
 - title: devrelshow episode 51 - Alex Kretzschmar from Tailscale
   name: The devrelshow with Fred
@@ -268,6 +332,10 @@
   date: "2026-07-02"
   type: livestream
   video: https://www.youtube.com/watch?v=kPEnsiG9hkg
+  shorts:
+    - title: Big AI models teaching a local one
+      url: https://www.youtube.com/shorts/C5A0JskYkPU
+      date: "2026-11-11"
 
 - title: JSWorld, Interview with Jan Peer Stöcklmair
   name: Backstage with Fred
@@ -282,6 +350,10 @@
   date: "2026-06-22"
   type: livestream
   video: https://www.youtube.com/watch?v=J0SSn7gc0Bo
+  shorts:
+    - title: Never make up an answer
+      url: https://www.youtube.com/shorts/kzSq_JYXzkY
+      date: "2026-12-03"
 
 - title: Surviving the JavaScript package managers jungle
   name: CopenhagenJS
@@ -342,6 +414,10 @@
   date: "2026-05-14"
   type: livestream
   video: https://www.youtube.com/watch?v=qqmsiSkZM3M
+  shorts:
+    - title: 'Show only what matters in code & slides'
+      url: https://www.youtube.com/shorts/IaadlypnlOI
+      date: "2026-05-15"
 
 - title: Nerdearla Chile, Interview with Andrea Griffiths
   name: Backstage with Fred
@@ -364,6 +440,10 @@
   date: "2026-04-23"
   type: livestream
   video: https://youtube.com/live/aY5SWnLO_9c
+  shorts:
+    - title: Is your documentation actually AI-ready?
+      url: https://www.youtube.com/shorts/xZLowrdjNJg
+      date: "2026-04-27"
 
 - title: 'Developers Documentation: your hidden strength'
   name: Nerdearla Chile
@@ -394,6 +474,10 @@
   date: "2026-04-09"
   type: livestream
   video: https://www.youtube.com/live/1SPme7zZGRk
+  shorts:
+    - title: "Joey's accordion & the A.I. song"
+      url: https://www.youtube.com/shorts/V4kyi_zd0XA
+      date: "2026-04-13"
 
 - title: Umbraco Sparks, Interview with Joe Glombek
   name: Backstage with Fred
@@ -1065,6 +1149,10 @@
   date: "2024-04-01"
   type: livestream
   video: https://www.youtube.com/watch?v=IjtQZFP2QTA
+  shorts:
+    - title: No contract developer advocates
+      url: https://www.youtube.com/shorts/YIqNw6b4cIE
+      date: "2026-12-07"
 
 - title: End-to-End testing & debugging with Tracetest
   name: Kubefirst Live
@@ -1104,6 +1192,10 @@
   date: "2024-03-07"
   type: livestream
   video: https://www.youtube.com/watch?v=fGMe3nbJU9M
+  shorts:
+    - title: The expert nobody wants to work with
+      url: https://www.youtube.com/shorts/p0oxRueLF80
+      date: "2026-12-03"
 
 - title: Get your resource requests 'Just Right' with Goldilocks
   name: Kubefirst Live
@@ -1134,6 +1226,10 @@
   date: "2024-02-20"
   type: livestream
   video: https://www.youtube.com/watch?v=zH-CVs55V68
+  shorts:
+    - title: Throw away the first page
+      url: https://www.youtube.com/shorts/6t3ERkFNI4E
+      date: "2026-11-07"
 
 - title: Surfing the Argo CD sync waves
   name: Civo Navigate
@@ -1157,6 +1253,10 @@
   date: "2024-02-13"
   type: livestream
   video: https://www.youtube.com/watch?v=vCJQmmsfcKw
+  shorts:
+    - title: Everyone is an influencer
+      url: https://www.youtube.com/shorts/HrY5IVZEPLg
+      date: "2026-11-09"
 
 - title: Adding applications to the kubefirst GitOps Catalog
   name: Kubefirst Live
@@ -1171,6 +1271,10 @@
   date: "2024-01-25"
   type: livestream
   video: https://www.youtube.com/watch?v=0sumXXdYZY8
+  shorts:
+    - title: A fair take-home test for DevRel
+      url: https://www.youtube.com/shorts/pCAZvbrdmhw
+      date: "2026-11-17"
 
 - title: From GitLab SaaS to GitLab self-managed on kubefirst
   name: Kubefirst Live
@@ -1185,6 +1289,10 @@
   date: "2024-01-11"
   type: livestream
   video: https://www.youtube.com/watch?v=ZBsGCR12oFI
+  shorts:
+    - title: Why an ambassador beats an employee
+      url: https://www.youtube.com/shorts/9jVjV6q39cQ
+      date: "2026-11-04"
 
 - title: Musing on platform engineering & cloud native trends with Abby Bangser
   name: Kubefirst Live
@@ -1199,6 +1307,10 @@
   date: "2023-12-14"
   type: livestream
   video: https://www.youtube.com/watch?v=mDfzgHR9w6w
+  shorts:
+    - title: Build it now? Not after layoffs
+      url: https://www.youtube.com/shorts/tpAYsI8jVQI
+      date: "2026-11-02"
 
 - title: Taking Ownership of the kubefirst's Argo Workflows
   name: Kubefirst Live
@@ -1213,6 +1325,10 @@
   date: "2023-11-30"
   type: livestream
   video: https://www.youtube.com/watch?v=KpXHxyFTARA
+  shorts:
+    - title: Paid to do what he did for free 💸
+      url: https://www.youtube.com/shorts/oLkjsuIy5OU
+      date: "2026-10-31"
 
 - title: 'Kubernetes Unpacked: Embracing GitOps & Best-Practice Tools with Kubefirst'
   name: Civo Livestream
@@ -1235,6 +1351,10 @@
   date: "2023-11-16"
   type: livestream
   video: https://www.youtube.com/watch?v=93weiQSO6vc
+  shorts:
+    - title: You get one shot with developers 🎯
+      url: https://www.youtube.com/shorts/0pD78qr9_Tw
+      date: "2026-10-27"
 
 - title: Breaking the Silos
   name: GitOps Strategies through Kubefirst
@@ -1249,6 +1369,10 @@
   date: "2023-11-02"
   type: livestream
   video: https://www.youtube.com/watch?v=fd8v15-11Ic
+  shorts:
+    - title: Hit the DevRel button 🔴
+      url: https://www.youtube.com/shorts/27tsEUmyRO0
+      date: "2026-10-19"
 
 - title: 'kubefirst 2.3: physical & virtual workload clusters'
   name: Kubefirst Live
@@ -1263,6 +1387,10 @@
   date: "2023-10-16"
   type: livestream
   video: https://www.youtube.com/watch?v=sQvimBNlvSY
+  shorts:
+    - title: Why so many DevRels have ADHD 🧠
+      url: https://www.youtube.com/shorts/_htme5k6XvE
+      date: "2026-10-19"
 
 - title: Open Source Friday with Kubefirst
   name: GitHub - Open Source Fridays
@@ -1284,6 +1412,10 @@
   date: "2023-10-04"
   type: livestream
   video: https://www.youtube.com/watch?v=lq4UHTJ4yEY
+  shorts:
+    - title: Is DevRel a real job? A spicy opinion 🌶️
+      url: https://www.youtube.com/shorts/49Y28nn3oyg
+      date: "2026-10-16"
 
 - title: 'k3d: the heart of kubefirst''s local platform'
   name: Kubefirst Live
@@ -1306,6 +1438,10 @@
   date: "2023-09-21"
   type: livestream
   video: https://www.youtube.com/watch?v=y_9zT57pyK0
+  shorts:
+    - title: The trick behind flawless live coding 🎬
+      url: https://www.youtube.com/shorts/xFOwvfxmwvs
+      date: "2026-10-14"
 
 - title: 'Testkube: orchestrate your tests natively on Kubernetes'
   name: Kubefirst Live
