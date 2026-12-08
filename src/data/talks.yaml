@@ -370,6 +370,10 @@
   date: "2026-06-04"
   type: livestream
   video: https://www.youtube.com/watch?v=PzHm7Q1X9as
+  shorts:
+    - title: DevRel is the voice of the developer
+      url: https://www.youtube.com/shorts/k7Wt1wNzikM
+      date: "2026-12-08"
 
 - title: Supercharge Moodle Course Design with TinyMCE Premium Tools
   name: MoodleMoot Canada
