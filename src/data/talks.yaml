@@ -1147,6 +1147,10 @@
   date: "2024-04-04"
   type: livestream
   video: https://www.youtube.com/watch?v=bCArd6cCJhk
+  shorts:
+    - title: Learning DevRel from your mistakes
+      url: https://www.youtube.com/shorts/MtxAa0oBvks
+      date: "2026-12-09"
 
 - title: devrelshow episode 13 - Baruch Sadogursky from Gradle
   name: The devrelshow with Fred
