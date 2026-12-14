@@ -71,18 +71,12 @@
   url: https://phparch.com/podcast/community-corner
   type: podcast
 
-- title: devrelshow episode 66 - April Yoho from GitHub
+- title: devrelshow episode 65 - April Yoho from GitHub
   name: The devrelshow with Fred
   url: https://fred.dev/devrelshow/
   date: "2026-12-17"
   type: livestream
-
-- title: devrelshow episode 65 - Jacob Plicque III from HashiCorp
-  name: The devrelshow with Fred
-  url: https://fred.dev/devrelshow/
-  date: "2026-12-10"
-  type: livestream
-  video: https://www.youtube.com/watch?v=MKkGdFPUCeg
+  video: https://www.youtube.com/watch?v=zF1ouyhF98Y
 
 - title: All Things Open, Interview with Ritvi Mishra
   name: Backstage with Fred
