@@ -163,7 +163,7 @@ module.exports = function (eleventyConfig) {
       }
     });
 
-    return [...tagSet];
+    return [...tagSet].sort((a, b) => a.localeCompare(b));
   });
 
   eleventyConfig.addFilter('pageTags', (tags) => {
