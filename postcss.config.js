@@ -20,9 +20,7 @@ if (!isDev) {
   const cssnano = require('cssnano');
 
   [].push.apply(plugins, [
-    cssnano({
-      preset: 'default',
-    }),
+    cssnano(),
   ]);
 }
 
