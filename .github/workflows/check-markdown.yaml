@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'scripts/README-TEMPLATE.md'
+      - '**.md'
 
 permissions:
   contents: read
@@ -12,19 +12,46 @@ jobs:
   check-markdown:
     runs-on: ubuntu-latest
     steps:
+      - name: List the Markdown files to check
+        id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            list=$(printf '%s\n' '**/*.md' '#**/node_modules')
+          else
+            base="$BEFORE"
+            # A new branch has no previous commit: compare it with the default branch
+            if [ "$base" = "0000000000000000000000000000000000000000" ]; then
+              base="$DEFAULT_BRANCH"
+            fi
+            # Added or edited files; a rename counts only when the content changed too
+            list=$(gh api "repos/$GITHUB_REPOSITORY/compare/$base...$GITHUB_SHA" \
+              --jq '.files[] | select(.filename | endswith(".md")) | select(.status == "added" or .status == "modified" or (.status == "renamed" and .changes > 0)) | .filename')
+          fi
+          {
+            echo 'list<<EOF'
+            echo "$list"
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+
       - name: Checkout this repository
+        if: steps.files.outputs.list != ''
         uses: actions/checkout@v6.0.2
 
       - name: Download .markdownlint.json
+        if: steps.files.outputs.list != ''
         uses: suisei-cn/actions-download-file@v1.6.0
         with:
           url: "https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json"
 
       - name: Validate Markdown
+        if: steps.files.outputs.list != ''
         uses: DavidAnson/markdownlint-cli2-action@v18.0.0
         with:
           command: config
           globs: |
             .markdownlint.json
-            **/*.md
-            #**/node_modules
+            ${{ steps.files.outputs.list }}
