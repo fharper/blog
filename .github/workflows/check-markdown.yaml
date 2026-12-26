@@ -43,15 +43,25 @@ jobs:
 
       - name: Download .markdownlint.json
         if: steps.files.outputs.list != ''
-        uses: suisei-cn/actions-download-file@v1.6.0
+        run: curl -fsSL -o .markdownlint.json https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json
+
+      - name: Setup Node.js
+        if: steps.files.outputs.list != ''
+        uses: actions/setup-node@v7.2.0
         with:
-          url: "https://raw.githubusercontent.com/fharper/gh-configs/main/.markdownlint.json"
+          node-version-file: .tools/.tool-versions
+          cache: npm
+          cache-dependency-path: .tools/markdownlint/package-lock.json
+
+      - name: Install markdownlint
+        if: steps.files.outputs.list != ''
+        run: npm ci --prefix .tools/markdownlint
 
       - name: Validate Markdown
         if: steps.files.outputs.list != ''
-        uses: DavidAnson/markdownlint-cli2-action@v18.0.0
-        with:
-          command: config
-          globs: |
-            .markdownlint.json
-            ${{ steps.files.outputs.list }}
+        env:
+          LIST: ${{ steps.files.outputs.list }}
+        run: |
+          # One file or glob per line
+          mapfile -t globs <<< "$LIST"
+          .tools/markdownlint/node_modules/.bin/markdownlint-cli2 --config .tools/markdownlint/.markdownlint-cli2.jsonc "${globs[@]}"
