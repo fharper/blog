@@ -39,7 +39,7 @@ jobs:
 
       - name: Checkout this repository
         if: steps.files.outputs.list != ''
-        uses: actions/checkout@v6.0.2
+        uses: actions/checkout@v7.0.1
 
       - name: Download .markdownlint.json
         if: steps.files.outputs.list != ''
