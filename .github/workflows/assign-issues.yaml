@@ -11,6 +11,6 @@ jobs:
         issues: write
     steps:
       - name: assign-issue
-        uses: pozil/auto-assign-issue@v1.14.0
+        uses: pozil/auto-assign-issue@v4.1.0
         with:
           assignees: fharper
